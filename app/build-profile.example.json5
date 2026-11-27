@@ -1,0 +1,58 @@
+// 复制为 build-profile.json5 后填入本机签名信息（该文件含密码，已被 .gitignore 忽略）。
+// DevEco Studio 的 “自动生成签名” 会自动写入真实路径与密码。
+{
+  app: {
+    signingConfigs: [
+      {
+        name: 'default',
+        type: 'HarmonyOS',
+        material: {
+          certpath: 'C:\\Users\\<user>\\.ohos\\config\\default_app_xxx.cer',
+          keyAlias: 'debugKey',
+          keyPassword: '',
+          profile: 'C:\\Users\\<user>\\.ohos\\config\\default_app_xxx.p7b',
+          signAlg: 'SHA256withECDSA',
+          storeFile: 'C:\\Users\\<user>\\.ohos\\config\\default_app_xxx.p12',
+          storePassword: '',
+        },
+      },
+    ],
+    products: [
+      {
+        name: 'default',
+        signingConfig: 'default',
+        targetSdkVersion: '26.0.0',
+        compatibleSdkVersion: '26.0.0',
+        runtimeOS: 'HarmonyOS',
+        buildOption: {
+          strictMode: {
+            caseSensitiveCheck: true,
+            useNormalizedOHMUrl: true,
+          },
+        },
+      },
+    ],
+    buildModeSet: [
+      {
+        name: 'debug',
+      },
+      {
+        name: 'release',
+      },
+    ],
+  },
+  modules: [
+    {
+      name: 'entry',
+      srcPath: './entry',
+      targets: [
+        {
+          name: 'default',
+          applyToProducts: [
+            'default',
+          ],
+        },
+      ],
+    },
+  ],
+}

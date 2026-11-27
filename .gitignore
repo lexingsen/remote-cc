@@ -1,0 +1,38 @@
+# ---- Rust / 服务端 ----
+/server/target/
+
+# ---- HarmonyOS / DevEco ----
+/app/.hvigor/
+**/build/
+/app/oh_modules/
+/app/entry/oh_modules/
+/local.properties
+/app/local.properties
+/.idea/
+/.preview/
+*.hap
+*.har
+*.hsp
+
+# ---- 本地签名配置（含证书密码，勿提交） ----
+/app/build-profile.json5
+
+# ---- 开发过程截图 ----
+/.shots/
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+
+# ---- 本机运行配置（含 token / 路径 / 设备凭据） ----
+/config.toml
+/server/config.toml
+*.local.toml
+/devices.json
+**/data/devices.json
+
+# ---- 环境变量与密钥 ----
+.env
+.env.*
+*.pem
+*.key
